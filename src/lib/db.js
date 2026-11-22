@@ -301,8 +301,6 @@ const setAccount = async (row) => {
 
   } else {
     // update existing account
-
-
     const [results] = await pool.execute(
       'update accounts set account_num = ?, name = ?, type = ?, starting_balance = ?, sortcode = ?, active = ? where uuid = ?',
       [
