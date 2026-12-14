@@ -3,7 +3,7 @@ import bodyParser from 'body-parser';
 import logger from './lib/logger.js';
 import cookieParser from 'cookie-parser';
 import cors from 'cors';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import multer from 'multer';
 import {
   authenticate,
