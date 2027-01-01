@@ -22,7 +22,7 @@
     "express-rate-limit": "^8.7.6",
     "jsonwebtoken": "^9.0.3",
     "multer": "^2.5.0",
-    "mysql2": "^3.26.6",
+    "mysql2": "^3.27.0",
     "pdf-parse-new": "^2.1.0",
     "uuid": "^14.0.3",
     "uuidv7": "^1.2.1",
